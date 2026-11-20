@@ -34,4 +34,3 @@ An associator is a memory key being used as an association for another memory ke
 The entire path from memorykey -> associator-> all embedded associators and associations. 
 In the live example, the branch goes from "Car", to "Interior", and then "Glovebox". The entire branch is
 those memory keys and their associations/associators.
-
